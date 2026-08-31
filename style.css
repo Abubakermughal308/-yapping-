@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.scroll-container {
+  scrollbar-width: none; /* or 'auto' or 'none' */
+}
